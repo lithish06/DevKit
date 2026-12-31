@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset=utf-8>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src data:">
+<title>DevKit · Offline tools</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,92%);background:#101418;color:#eef3f7;font:16px system-ui}header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0}header{border-bottom:1px solid #303840;font-size:23px;letter-spacing:-1px}i,small{color:#81e7bd;font:13px monospace;letter-spacing:0}i{font-size:23px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0}button,a{font:600 14px system-ui;color:#ccd6df;border:none;border-radius:9px;background:#263039;padding:11px 17px;cursor:pointer;text-decoration:none}button:hover,a:hover{filter:brightness(1.25)}[aria-pressed=true],#run{background:#81e7bd;color:#102a20}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-2px;margin:0}p,footer{color:#aab7c4}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:32px}section{min-width:0;background:#191f25;border:1px solid #343d45;border-radius:15px;overflow:hidden}aside{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #343d45;font:13px monospace}span{margin-right:auto}textarea,article{display:block;width:100%;height:325px;background:none;border:none;resize:vertical;color:#d7ebe4;font:15px/1.65 monospace;padding:20px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap}textarea:focus{outline:2px solid #81e7bd;outline-offset:-2px}.md{white-space:normal;font:16px system-ui}.md h1{font-size:28px}.md a{padding:0;color:#81e7bd;background:none}img{max-width:100%;display:block;margin:auto;height:auto}footer{font-size:14px}
+</style>
+<header><b><i>&lt;/&gt;</i> DevKit</b><small>● Local processing</small></header>
+<nav></nav><h1></h1><p></p>
+<main><section><aside><span id="label">Input</span><button id="clear">Clear</button><button id="run"></button></aside><textarea aria-labelledby="label" spellcheck="false"></textarea></section>
+<section><aside><span>Output</span><button id="copy">Copy</button><a hidden download="code.gif">Save GIF</a></aside><article aria-label="Output"></article></section></main>
+<footer><span role="status"></span>DevKit / 1.0</footer>
+<script src="qrcode.js"></script><script src="qrcode_UTF8.js"></script><script src="markdown-it.min.js"></script><script src="app.js"></script>
